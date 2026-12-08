@@ -21,4 +21,7 @@ when closing a wandio writer.
 Thanks to Justin Loye for reporting and fixing an issue where libcurl 8.6
 caused HTTP downloads to become incredibly slow.
 
+Thanks to Weili Wu, Deepak Gouda, and Iliana Xygkou for reporting and
+fixing an issue where failed HTTP downloads would not resume correctly.
+
 Thanks to Brad Cowie for packaging libwandio for Debian.

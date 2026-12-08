@@ -73,7 +73,7 @@ find $RPM_BUILD_ROOT -name '*.la' -exec rm -f {} ';'
 %{_bindir}/wandiocat
 
 %changelog
-* Thu Oct 22 2026 Shane Alcock <shane@alcock.co.nz> - 4.2.8-1
+* Wed Dec 9 2026 Shane Alcock <shane@alcock.co.nz> - 4.2.8-1
 - New upstream release (4.2.8)
 
 * Tue Jun 9 2026 Shane Alcock <shane@alcock.co.nz> - 4.2.7-1

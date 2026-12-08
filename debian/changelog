@@ -1,8 +1,10 @@
 libwandio1 (4.2.8-1) unstable; urgency=medium
 
   * Fix terrible HTTP read performance when linked against libcurl 8.6
+  * Fix bug introduced in 4.2.7 that prevented dropped HTTP connections
+    from being resumed.
 
- -- Shane Alcock <shane@alcock.co.nz>  Thu, 22 Oct 2026 17:42:10 +1300
+ -- Shane Alcock <shane@alcock.co.nz>  Wed, 9 Dec 2026 11:22:25 +1300
 
 libwandio1 (4.2.7-1) unstable; urgency=medium
 

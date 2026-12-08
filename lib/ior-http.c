@@ -170,7 +170,7 @@ static int fill_buffer(io_t *io) {
                 }
                 if (DATA(io)->total_length < 0) {
                         // update file length.
-                        double cl;
+                        curl_off_t cl;
                         curl_easy_getinfo(DATA(io)->curl,
                                           CURLINFO_CONTENT_LENGTH_DOWNLOAD_T,
                                           &cl);
